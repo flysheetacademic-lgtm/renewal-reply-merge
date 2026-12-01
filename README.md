@@ -2,7 +2,7 @@
 
 這是一個可部署到 GitHub Pages 的純前端工具。它從 Google Drive 讀取業務回覆 Excel，並在瀏覽器記憶體中更新使用者選擇的本機 Excel 複本。
 
-正式網站：<https://wilson100043-byte.github.io/renewal-reply-merge/>
+正式網站：<https://flysheetacademic-lgtm.github.io/renewal-reply-merge/>（2026-12-01 repo 轉到公司帳號後的新網址；舊網址已失效）
 
 ## 使用者流程
 
